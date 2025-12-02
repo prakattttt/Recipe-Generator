@@ -1,0 +1,26 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    min-height: 4rem;
+    box-shadow: rgba(0, 0, 0, 0.2) 0px 3px 8px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1.5rem;
+    gap: 0.5rem;
+}
+
+.navbar > img {
+    width: 3rem;
+}
+
+.navbar span {
+    font-size: 1.5rem;
+    font-weight: bold;
+}

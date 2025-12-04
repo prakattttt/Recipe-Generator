@@ -62,18 +62,25 @@
 }
 
 .btn svg {
-    width: 15px;
-    color: #ffff;
-    position: absolute;
-    top: calc(50% - 0.5rem);
-    left: 10px;
+  width: 15px;
+  color: #ffff;
+  position: absolute;
+  top: calc(50% - 0.5rem);
+  left: 10px;
+}
+
+.list-of-ingredients {
+  margin: 2rem 4rem;
+  border-radius: 1.5rem;
+  padding: 2rem 4rem;
+}
+
+.main-header {
+  font-size: 3rem;
 }
 
 .list-items {
-  margin: 2rem 4rem;
-  background-color: #eaeaea;
-  border-radius: 1.5rem;
-  padding: 3rem 6rem;
+  margin: 2rem;
   display: flex;
   gap: 1.5rem;
   flex-direction: column;
@@ -82,6 +89,6 @@
 }
 
 .item {
-  font-size: 1.25rem;
+  font-size: 1.2rem;
+  font-weight: 500;
 }
-

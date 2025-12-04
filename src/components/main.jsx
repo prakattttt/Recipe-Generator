@@ -1,7 +1,18 @@
+import { useState } from "react";
+
 export default function Main() {
+  const [ingredients, setIngredients] = useState([]);
+  const ingredientListItems = ingredients.map((ing) => <li>{ing}</li>);
+  function handleSubmit(event) {
+    event.preventDefault();
+    const form = new FormData(event.currentTarget);
+    const ingredient = form.get("ingredients");
+    setIngredients(prevIngredients => [...prevIngredients, ingredient]);
+    form.reset();
+  }
   return (
     <div className="form-section">
-      <form action="#" id="form">
+      <form action="#" id="form" onSubmit={handleSubmit}>
         <input
           type="text"
           name="ingredients"
@@ -20,6 +31,9 @@ export default function Main() {
           Add ingridient:
         </button>
       </form>
+      <ul>
+        { ingredientListItems }
+      </ul>
     </div>
   );
 }

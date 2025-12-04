@@ -68,3 +68,20 @@
     top: calc(50% - 0.5rem);
     left: 10px;
 }
+
+.list-items {
+  margin: 2rem 4rem;
+  background-color: #eaeaea;
+  border-radius: 1.5rem;
+  padding: 3rem 6rem;
+  display: flex;
+  gap: 1.5rem;
+  flex-direction: column;
+  justify-content: center;
+  align-items: first baseline;
+}
+
+.item {
+  font-size: 1.25rem;
+}
+

@@ -30,10 +30,10 @@ export default function Main() {
           Add ingridient:
         </button>
       </form>
-        {ingredients.length > 0 && <div className="list-of-ingredients">
+        {ingredients.length > 0 && <section className="list-of-ingredients">
           <h1 className="main-heading">Ingredients on Hand: </h1>
           <ul className="list-items">{ingredientListItems}</ul>
-        </div>}
+        </section>}
     </div>
   );
 }

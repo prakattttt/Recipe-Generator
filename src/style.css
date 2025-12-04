@@ -79,6 +79,7 @@
   margin: 0 auto;
   border-radius: 1.5rem;
   padding: 2rem 4rem;
+  padding-bottom: 0;
 }
 
 .main-header {
@@ -86,7 +87,7 @@
 }
 
 .list-items {
-  margin: 2rem 0 0.5rem 2rem;
+  margin: 2rem 0 0 2rem;
   display: flex;
   gap: 1.5rem;
   flex-direction: column;
@@ -100,8 +101,7 @@
 }
 
 .get-recipie-card {
-  margin: 0 auto;
-  margin-bottom: 1.5rem;
+  margin: 3rem auto;
   display: flex;
   justify-content: space-between;
   align-items: center;

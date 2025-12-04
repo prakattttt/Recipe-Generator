@@ -1,12 +1,7 @@
 import { useState } from "react";
 
 export default function Main() {
-  const [ingredients, setIngredients] = useState([
-    "Ingredient1",
-    "Ingredient2",
-    "Ingredient3",
-    "Ingredient4",
-  ]);
+  const [ingredients, setIngredients] = useState([]);
   const ingredientListItems = ingredients.map((ing) => (
     <li className="item">{ing}</li>
   ));
@@ -22,7 +17,7 @@ export default function Main() {
             type="text"
             name="ingredients"
             id="ingredients"
-            placeholder="e.g. condensed milk"
+            placeholder="e.g. condensed milk (at least four)"
           />
           <button className="btn">
             <svg
@@ -38,20 +33,20 @@ export default function Main() {
         </form>
       </div>
       {ingredients.length > 0 && (
-        <section className="list-of-ingredients">
-          <h1 className="main-heading">Ingredients on Hand: </h1>
-          <ul className="list-items">{ingredientListItems}</ul>
-        </section>
-      )}
-      <section className="get-recipie-card">
-        <div className="get-recipie-text">
-          <h2>Ready for a Recipie?</h2>
-          <p>Generate a recipie from your list of ingredients.</p>
-        </div>
-        <button className="btn-2">
-          Get a recipie
-        </button>
-      </section>
+          <section className="list-of-ingredients">
+            <h1 className="main-heading">Ingredients on Hand: </h1>
+            <ul className="list-items">{ingredientListItems}</ul>
+          </section>
+          )}
+          {ingredients.length > 3 && (
+          <section className="get-recipie-card">
+            <div className="get-recipie-text">
+              <h2>Ready for a Recipie?</h2>
+              <p>Generate a recipie from your list of ingredients.</p>
+            </div>
+            <button className="btn-2">Get a recipie</button>
+          </section>
+          )}
     </>
   );
 }

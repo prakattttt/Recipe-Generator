@@ -1,6 +1,7 @@
 import { useState } from "react";
 import Recipie from "./Recipie.jsx";
 import Ingredients from "./Ingredients.jsx";
+import { getRecipeFromMistral } from "../../ai.js";
 
 export default function Core() {
   const [ingredients, setIngredients] = useState([
@@ -14,8 +15,9 @@ export default function Core() {
     setIngredients((prevIngredients) => [...prevIngredients, ingredient]);
   }
   const [isShown, setIsShown] = useState(false);
-  function showRecipie() {
-    setIsShown((prevIsShown) => !prevIsShown);
+  async function getRecipie() {
+    const genRecipie = await getRecipeFromMistral(ingredients);
+    console.log(genRecipie);
   }
   return (
     <>
@@ -40,7 +42,7 @@ export default function Core() {
           </button>
         </form>
       </div>
-      <Ingredients ingredients={ingredients} showRecipie={showRecipie} isShown={isShown}/>
+      <Ingredients ingredients={ingredients} getRecipie={getRecipie} isShown={isShown}/>
       {isShown && <Recipie />}
     </>
   );

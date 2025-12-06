@@ -1,0 +1,47 @@
+import { useState } from "react";
+import Recipie from "./Recipie.jsx";
+import Ingredients from "./Ingredients.jsx";
+
+export default function Core() {
+  const [ingredients, setIngredients] = useState([
+    "milk",
+    "sugar",
+    "honey",
+    "caramel",
+  ]);
+  function handleSubmit(formData) {
+    const ingredient = formData.get("ingredients");
+    setIngredients((prevIngredients) => [...prevIngredients, ingredient]);
+  }
+  const [isShown, setIsShown] = useState(false);
+  function showRecipie() {
+    setIsShown((prevIsShown) => !prevIsShown);
+  }
+  return (
+    <>
+      <div className="form-section">
+        <form action={handleSubmit} id="form">
+          <input
+            type="text"
+            name="ingredients"
+            id="ingredients"
+            placeholder="e.g. condensed milk (at least four)"
+          />
+          <button className="btn">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 16 16"
+              fill="currentColor"
+              class="size-4"
+            >
+              <path d="M8.75 3.75a.75.75 0 0 0-1.5 0v3.5h-3.5a.75.75 0 0 0 0 1.5h3.5v3.5a.75.75 0 0 0 1.5 0v-3.5h3.5a.75.75 0 0 0 0-1.5h-3.5v-3.5Z" />
+            </svg>
+            Add ingridient:
+          </button>
+        </form>
+      </div>
+      <Ingredients ingredients={ingredients} showRecipie={showRecipie} isShown={isShown}/>
+      {isShown && <Recipie />}
+    </>
+  );
+}

@@ -1,11 +1,11 @@
-import Header from "./components/header.jsx";
-import Main from "./components/main.jsx";
+import Header from "./components/Header.jsx";
+import Core from "./components/Core.jsx";
 
 export default function App() {
   return (
     <>
       <Header />
-      <Main />
+      <Core />
     </>
   );
 }

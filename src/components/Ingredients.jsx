@@ -17,7 +17,7 @@ export default function Ingredients(props) {
             <p>Generate a recipie from your list of ingredients.</p>
           </div>
           <button className="btn-2" onClick={props.getRecipie}>
-            {props.isShown ? "Hide" : "Get"} recipie
+            Get recipie
           </button>
         </section>
       )}

@@ -4,20 +4,15 @@ import Ingredients from "./Ingredients.jsx";
 import { getRecipeFromMistral } from "../../ai.js";
 
 export default function Core() {
-  const [ingredients, setIngredients] = useState([
-    "milk",
-    "sugar",
-    "honey",
-    "caramel",
-  ]);
+  const [ingredients, setIngredients] = useState([]);
   function handleSubmit(formData) {
     const ingredient = formData.get("ingredients");
     setIngredients((prevIngredients) => [...prevIngredients, ingredient]);
   }
-  const [isShown, setIsShown] = useState(false);
+  const [recipie, setRecipie] = useState("");
   async function getRecipie() {
     const genRecipie = await getRecipeFromMistral(ingredients);
-    console.log(genRecipie);
+    setRecipie(genRecipie);
   }
   return (
     <>
@@ -42,8 +37,8 @@ export default function Core() {
           </button>
         </form>
       </div>
-      <Ingredients ingredients={ingredients} getRecipie={getRecipie} isShown={isShown}/>
-      {isShown && <Recipie />}
+      <Ingredients ingredients={ingredients} getRecipie={getRecipie} />
+      {recipie && <Recipie recipie={recipie}/>}
     </>
   );
 }

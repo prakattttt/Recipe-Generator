@@ -136,51 +136,14 @@
   max-width: 800px;
   margin: 4rem auto;
   padding: 0 1rem;
+  line-height: 28px;
+  font-size: 1.15rem;
+  color: #414141;
 }
 
-.recommendation-title {
-  font-size: 1.8rem;
-  text-align: center;
-  margin-bottom: 1.5rem;
-  font-weight: bold;
-}
-
-.suggested-recipe-container {
-  background-color: #f3f3f3;
-  padding: 2rem 2.5rem;
-  border-radius: 1rem;
-  box-shadow: rgba(0, 0, 0, 0.12) 0px 3px 8px;
-  line-height: 1.65;
-}
-
-.suggested-recipe-container p {
-  font-size: 1.2rem;
-  color: #333;
-  margin-bottom: 1rem;
-}
-
-.suggested-recipe-container h3 {
-  font-size: 1.5rem;
-  margin-top: 1.75rem;
-  margin-bottom: 0.5rem;
-  font-weight: bold;
-}
-
-.suggested-recipe-container strong {
-  font-size: 1.25rem;
-}
-
-.suggested-recipe-container ul,
-.suggested-recipe-container ol {
-  margin-left: 1.5rem;
-  margin-top: 0.4rem;
-}
-
-.suggested-recipe-container li {
-  margin-bottom: 0.45rem;
-  font-size: 1.1rem;
-}
-
-.instructions {
+.recommendation-section h3 {
   margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
 }
+
+

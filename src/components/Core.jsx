@@ -14,8 +14,11 @@ export default function Core() {
     const genRecipie = await getRecipeFromMistral(ingredients);
     setRecipie(genRecipie);
   }
-   function clearAll() {
-    setIngredients([]); 
+  function clearAll() {
+    setIngredients([]);
+  }
+  function deleteIngredient(index) {
+    setIngredients((prev) => prev.filter((_, i) => i !== index));
   }
   return (
     <>
@@ -40,8 +43,13 @@ export default function Core() {
           </button>
         </form>
       </div>
-      <Ingredients ingredients={ingredients} getRecipie={getRecipie} clearAll={clearAll}/>
-      {recipie && <Recipie recipie={recipie}/>}
+      <Ingredients
+        ingredients={ingredients}
+        getRecipie={getRecipie}
+        clearAll={clearAll}
+        deleteIngredient={deleteIngredient}
+      />
+      {recipie && <Recipie recipie={recipie} />}
     </>
   );
 }

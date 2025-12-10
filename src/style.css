@@ -49,11 +49,6 @@
   transition: 0.25s ease;
 }
 
-#ingredients:focus {
-  outline: 2px solid rgb(255, 98, 81);
-  box-shadow: 0 0 5px rgba(255, 98, 81, 0.5);
-}
-
 #ingredients::placeholder {
   font-size: 0.8rem;
 }
@@ -90,6 +85,7 @@
   border-radius: 1.5rem;
   padding: 2rem 4rem;
   padding-bottom: 0;
+  animation: fadeIn 0.5s ease;
 }
 
 .list-items {
@@ -188,4 +184,37 @@
 .recommendation-section h3 {
   margin-top: 1.5rem;
   margin-bottom: 0.5rem;
+}
+
+.item {
+  font-size: 1.2rem;
+  font-weight: 500;
+  position: relative;
+  padding-right: 2rem;
+  animation: popIn 0.25s ease;
+}
+
+.delete-btn {
+  position: absolute;
+  right: 0;
+  top: 0;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.cross {
+  width: 20px;
+  opacity: 0;
+  transition: 0.2s ease;
+}
+
+.item:hover .cross {
+  cursor: pointer;
+  opacity: 1;
+  stroke: rgb(255, 80, 80);
+}
+
+.cross:hover {
+  transform: scale(1.2);
 }

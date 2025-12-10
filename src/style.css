@@ -74,6 +74,25 @@
   left: 10px;
 }
 
+.ingrident-btn {
+  height: 2.25rem;
+  min-width: calc(150px - 1.5rem);
+  padding: 0.5rem;
+  margin-top: 1.75rem;
+  margin-left: 0.75rem;
+  background-color: #000000;
+  color: #ffff;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.ingrident-btn:hover {
+  transform: translateY(0.1rem);
+  scale: 1.025;
+}
+
 .list-of-ingredients {
   max-width: 800px;
   margin: 0 auto;

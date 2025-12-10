@@ -8,6 +8,7 @@ export default function Ingredients(props) {
         <section className="list-of-ingredients">
         <h1 className="main-heading">Ingredients on Hand: </h1>
         <ul className="list-items">{ingredientListItems}</ul>
+        <button className="ingrident-btn" onClick={props.clearAll}>Clear List</button>
       </section>
       )}
       {props.ingredients.length > 3 && (

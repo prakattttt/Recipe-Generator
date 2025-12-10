@@ -14,6 +14,9 @@ export default function Core() {
     const genRecipie = await getRecipeFromMistral(ingredients);
     setRecipie(genRecipie);
   }
+   function clearAll() {
+    setIngredients([]); 
+  }
   return (
     <>
       <div className="form-section">
@@ -37,7 +40,7 @@ export default function Core() {
           </button>
         </form>
       </div>
-      <Ingredients ingredients={ingredients} getRecipie={getRecipie} />
+      <Ingredients ingredients={ingredients} getRecipie={getRecipie} clearAll={clearAll}/>
       {recipie && <Recipie recipie={recipie}/>}
     </>
   );

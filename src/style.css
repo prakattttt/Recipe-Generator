@@ -186,6 +186,10 @@
   margin-bottom: 0.5rem;
 }
 
+.recommendation-section h1 {
+  margin: 2rem 0;
+}
+
 .item {
   font-size: 1.2rem;
   font-weight: 500;

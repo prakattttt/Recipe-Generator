@@ -23,7 +23,7 @@ Format the whole recipe cleanly in markdown.
 Also add text on the starting and bottom with emojis to make the user interface more appealing.
 `;
 
-const HF_ACCESS_TOKEN = import.meta.env.VITE_HF_ACCESS_TOKEN;
+const HF_ACCESS_TOKEN = import.meta.env.VITE_HF_ACCESS_TOKEN; //access token inside env file
 
 const hf = new InferenceClient(HF_ACCESS_TOKEN);
 
